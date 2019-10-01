@@ -36,8 +36,16 @@ public class FullscreenActivity extends AppCompatActivity {
         }
     }
     public void learn(View v){
-        Toast T=Toast.makeText(this,"I am Learning", Toast.LENGTH_SHORT);
-        T.show();
+        Intent intent = new Intent(FullscreenActivity.this, learnActivity.class);
+        startActivity(intent);
+    }
+    public void play(View v){
+        Intent intent = new Intent(FullscreenActivity.this, playActivity.class);
+        startActivity(intent);
+    }
+    public void about(View v){
+        Intent intent = new Intent(FullscreenActivity.this, aboutActivity.class);
+        startActivity(intent);
     }
     /**
      * Whether or not the system UI should be auto-hidden after

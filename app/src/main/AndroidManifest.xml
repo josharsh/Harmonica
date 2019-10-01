@@ -9,9 +9,10 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
-        <activity android:name=".MainActivity">
-
-        </activity>
+        <activity android:name=".aboutActivity"></activity>
+        <activity android:name=".playActivity" />
+        <activity android:name=".learnActivity" />
+        <activity android:name=".MainActivity" />
         <activity android:name=".HarpActivity" />
         <activity
             android:name=".FullscreenActivity"
