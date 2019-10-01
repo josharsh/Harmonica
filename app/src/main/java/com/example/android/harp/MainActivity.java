@@ -18,7 +18,8 @@ import org.w3c.dom.Text;
 import static android.content.ClipDescription.MIMETYPE_TEXT_PLAIN;
 
 public class MainActivity extends AppCompatActivity {
-     TextView T;EditText in;
+     TextView T;
+     EditText in;
     public final static String MESSAGE_KEY ="M";
     @Override
     protected void onCreate(Bundle savedInstanceState) {

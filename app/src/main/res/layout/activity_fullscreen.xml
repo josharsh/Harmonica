@@ -23,17 +23,18 @@
         android:paddingBottom="100dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:columnCount="2"
-        >
+        android:columnCount="2">
+
         <LinearLayout android:orientation="vertical"
             android:padding="25dp">
+
             <ImageButton
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/music"
-            android:onClick="learn"
-            android:background="@null"
-            />
+                android:id="@+id/learnClick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:onClick="learn"
+                android:src="@drawable/music" />
         <TextView
             android:layout_width="wrap_content"
             android:paddingLeft="18dp"
@@ -42,18 +43,18 @@
             android:textColor="#F44336"
             android:textSize="25sp"
             android:textStyle="bold"
-            android:fontFamily="Roboto"
-            /></LinearLayout>
+            android:fontFamily="Roboto" />
+        </LinearLayout>
 
         <LinearLayout android:orientation="vertical"
             android:padding="25dp">
+
             <ImageButton
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/play"
-            android:onClick="learn"
-            android:background="@null"
-            />
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:onClick="play"
+                android:src="@drawable/play" />
             <TextView
                 android:layout_width="wrap_content"
                 android:paddingLeft="18dp"
@@ -62,17 +63,19 @@
                 android:textColor="#2196F3"
                 android:textSize="25sp"
                 android:textStyle="bold"
-                android:fontFamily="Roboto"
-                /></LinearLayout>
+                android:fontFamily="Roboto" />
+        </LinearLayout>
 
         <LinearLayout android:orientation="vertical"
-            android:padding="25dp"><ImageButton
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:src="@drawable/about"
-            android:onClick="learn"
-            android:background="@null"
-            />
+            android:padding="25dp">
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:onClick="about"
+                android:src="@drawable/about" />
+
             <TextView
                 android:layout_width="wrap_content"
                 android:paddingLeft="18dp"
@@ -81,8 +84,8 @@
                 android:textColor="#9C27B0"
                 android:textSize="25sp"
                 android:textStyle="bold"
-                android:fontFamily="Roboto"
-                /></LinearLayout>
+                android:fontFamily="Roboto" />
+        </LinearLayout>
 
         <LinearLayout android:orientation="vertical"
             android:padding="25dp">
@@ -91,8 +94,7 @@
             android:layout_height="wrap_content"
             android:src="@drawable/invite"
             android:onClick="sendInvite"
-            android:background="@null"
-            />
+            android:background="@null" />
             <TextView
                 android:layout_width="wrap_content"
                 android:paddingLeft="12dp"
@@ -102,10 +104,11 @@
                 android:textColor="#FFEEA3"
                 android:textSize="25sp"
                 android:textStyle="bold"
-                android:fontFamily="Roboto"
-                /></LinearLayout>
+                android:fontFamily="Roboto" />
+            </LinearLayout>
 
-    </GridLayout></LinearLayout>
+        </GridLayout>
+    </LinearLayout>
 
     <!--<TextView
         android:id="@+id/fullscreen_content"
