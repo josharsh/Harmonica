@@ -30,10 +30,12 @@ public class HarpActivity extends AppCompatActivity {
             String message = intent.getStringExtra(MESSAGE_KEY);
             // Log.v("H0000higgggggg",message);
             TextView Vi = findViewById(R.id.outputSecondView);
-            if (message != null && !message.isEmpty()) {
-                Toast.makeText(this, "HELLO", Toast.LENGTH_SHORT).show();
+            if (message == null || message.trim().isEmpty()) {
+                Toast.makeText(this, R.string.no_notes_to_display, Toast.LENGTH_SHORT).show();
+                Vi.setText("");
+            } else {
+                Vi.setText(message);
             }
-            Vi.setText(message);
         }
 
     }
@@ -45,12 +47,17 @@ public class HarpActivity extends AppCompatActivity {
     public void copyToClipboard(View view){
         TextView TV = findViewById(R.id.outputSecondView);
         CharSequence output = TV.getText();
-        if (output == null){
+        if (output == null || output.toString().trim().isEmpty()){
+            Toast.makeText(this, R.string.nothing_to_copy, Toast.LENGTH_SHORT).show();
             return;
         }
         ClipboardManager clipboard = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
-        ClipData clip = ClipData.newPlainText("Numeric harmonica notation", output);
+        if (clipboard == null) {
+            return;
+        }
+        ClipData clip = ClipData.newPlainText("Numeric harmonica notation", output.toString().trim());
         clipboard.setPrimaryClip(clip);
+        Toast.makeText(this, R.string.copied_to_clipboard, Toast.LENGTH_SHORT).show();
     }
 
 

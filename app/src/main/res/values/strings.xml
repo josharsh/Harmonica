@@ -14,7 +14,12 @@
     <string name="play">PLAY</string>
     <string name="about">ABOUT</string>
     <string name="invite">INVITE</string>
-    <string name="note_conversion_here">Nummeric harmonica notation</string>
+    <string name="note_conversion_here">Numeric harmonica notation</string>
+    <string name="empty_input">Please enter sargam notes first</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="nothing_to_copy">Nothing to copy yet</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="no_notes_to_display">No converted notes to display</string>
 
 
 </resources>
